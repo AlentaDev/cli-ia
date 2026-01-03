@@ -1,0 +1,25 @@
+{
+  "name": "cli-ia",
+  "version": "1.0.0",
+  "description": "Perplexity AI CLI tool",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "genkit start -- node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "AlentaDev - Juan Ginés Alentà",
+  "license": "ISC",
+  "packageManager": "pnpm@10.27.0",
+  "dependencies": {
+    "@genkit-ai/google-genai": "^1.27.0",
+    "@tavily/core": "^0.6.4",
+    "chalk": "^5.6.2",
+    "dotenv": "^17.2.3",
+    "genkit": "^1.27.0",
+    "ora": "^9.0.0",
+    "zod": "^4.3.4"
+  }
+}
